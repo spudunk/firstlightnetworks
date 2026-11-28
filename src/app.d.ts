@@ -1,11 +1,13 @@
 import 'unplugin-icons/types/svelte'
-import type { KVNamespace } from '@cloudflare/workers-types';
+import type { KVNamespace, D1Database, EmailBinding } from '@cloudflare/workers-types';
 // See https://svelte.dev/docs/kit/types#app.d.ts
 // for information about these interfaces
 declare global {
 	namespace Cloudflare {
 		interface Env {
 			KV: KVNamespace;
+			DB: D1Database;
+			EMAIL: EmailBinding;
 		}
 	}
 
