@@ -81,11 +81,14 @@
           Guaranteed Results
         </h3>
         <p class="text-zinc-400">
-          3-year warranty, post-install testing, homeowner walkthrough, and
+          10-year workmanship guarantee, post-install testing, homeowner walkthrough, and
           ongoing support included.
         </p>
       </div>
     </div>
+    <p class="mt-8 text-zinc-400 max-w-3xl">
+      The First Light Networks workmanship guarantee lasts 10 years and covers any issues caused by incorrect install or termination. It covers install, termination, and configuration, and is company-wide on all First Light Networks jobs. Outdoor wire sections and outdoor terminations are guaranteed 3 years only. Excludes wear and tear, animal damage, and moisture damage due to building issues. Omada equipment is covered by the manufacturer's own guarantees (provided by Omada, not FLN).
+    </p>
   </section>
 
   <!-- Pre-Configured Systems -->

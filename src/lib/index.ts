@@ -57,7 +57,7 @@ export const footerLinks = [
 
 
 // Used in schemas and home page
-export const trustItems = ["Structured Cabling Plans", "Full indoor + outdoor coverage", "Pre-configured & tested systems", "3-year warranty", "Builder volume pricing"];
+export const trustItems = ["Structured Cabling Plans", "Full indoor + outdoor coverage", "Pre-configured & tested systems", "10-year workmanship guarantee", "Builder volume pricing"];
 
 // used in schemas and how it works
 export const steps = [
